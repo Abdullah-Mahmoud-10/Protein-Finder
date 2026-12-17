@@ -1,4 +1,5 @@
 # Protein Finder
+![Protein Finder interface](Protein-Finder-ui.png)
 
 A free, open-source tool that helps researchers find the right experimental
 3D structure for a human protein in the RCSB Protein Data Bank (PDB),
